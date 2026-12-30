@@ -4,7 +4,8 @@
   <h3>🎓 Product Management/ Business Data Analyst | Data Operations | Data Quality | Analytics Engineer </h3>
   <p>
     🚀 Building data pipelines from raw data to clean, decision-ready insights<br/>
-    📊 Turning e-commerce data into practical dashboards & reports
+    📊 Turning e-commerce data into practical dashboards & reports <br/>
+    🐱 Product full life-cycle solving real problems in our life to make it better.
   </p>
    <h4 align="center">gmail: phuongtrangnguyenha.work@gmail.com</h4>
 </div>
