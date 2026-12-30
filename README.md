@@ -1,7 +1,7 @@
 <div align="center">
   <h1>Nguyễn Hà Phương Trang</h1>
   <h2>(Fresher Management Information System)</h2>
-  <h3>🎓 Product Management/ Business Data Analyst | DATA OPERATIONS | DATA QUALITY | ANALYTICS ENGINEER</h3>
+  <h3>🎓 Product Management/ Business Data Analyst | Data Operations | Data Quality | Analytics Engineer </h3>
   <p>
     🚀 Building data pipelines from raw data to clean, decision-ready insights<br/>
     📊 Turning e-commerce data into practical dashboards & reports
